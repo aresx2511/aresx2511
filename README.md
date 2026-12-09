@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hola, soy Ares Álvarez Parada
 
-<!--
-**aresx2511/aresx2511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador web. Estoy en 2º de Desarrollo de Aplicaciones Web y busco prácticas para marzo.
 
-Here are some ideas to get you started:
+Me gusta programar y entender cómo funciona todo, desde lo que ve el usuario hasta lo que pasa en el servidor. Trabajo a gusto en equipo y no me cuesta explicar cosas técnicas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mi web y portfolio: **[aresdaw204.es](https://aresdaw204.es)**
+
+### Proyectos
+
+- [daw-javascript](https://github.com/aresx2511/daw-javascript): ejercicios de JavaScript del ciclo
+- [daw-php](https://github.com/aresx2511/daw-php): ejercicios de PHP del ciclo
+
+### Tecnologías
+
+HTML5 · CSS3 · JavaScript · PHP · Java · Node.js · MySQL · LAMP · Git · Linux
+
+### Formación
+
+- Grado Superior en DAW, 2º curso. Prácticas en marzo.
+- El curso que viene: Máster FP en Inteligencia Artificial y Big Data, a distancia.
+
+### Idiomas
+
+Español y gallego nativos. Inglés B1.
